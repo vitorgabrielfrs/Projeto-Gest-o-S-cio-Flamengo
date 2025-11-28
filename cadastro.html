@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>CRF - Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imgs/Flamengo-RJ_(BRA).png" type="image/x-icon">
+</head>
+<body>
+
+    <img id="crb" src="imgs/Flamengo-RJ_(BRA).png" alt="Logo Flamengo">
+
+    <div class="container">
+        <form id="formulario">
+
+            <h1>Cadastre-se</h1>
+
+            <div class="input">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" required>
+            </div>
+
+            <div class="input">
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf" required>
+            </div>
+
+            <div class="input">
+                <label for="nascimento">Data de Nascimento:</label>
+                <input type="date" id="nascimento" required>
+            </div>
+
+            <div class="input">
+                <label for="sexo">Sexo:</label>
+                <select id="sexo" required>
+                    <option value="">Selecione</option>
+                    <option>Masculino</option>
+                    <option>Feminino</option>
+                    <option>Outro</option>
+                </select>
+            </div>
+
+            <div class="input">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="input senha">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" required>
+            </div>
+
+            <div class="input senha">
+                <label for="confirmarSenha">Confirmar Senha:</label>
+                <input type="password" id="confirmarSenha" required>
+            </div>
+
+            <!-- ✅ BOTÃO DENTRO DO CONTAINER -->
+            <button type="submit" id="botao">Cadastrar</button>
+
+            <p id="errorMessage" class="error-message"></p>
+
+        </form>
+    </div>
+
+</body>
+</html>
